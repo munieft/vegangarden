@@ -347,6 +347,8 @@ button{font:inherit;color:inherit;cursor:pointer}
   .hero-title .hero-l1,.hero-title em{white-space:nowrap}
 }
 
+.two-line em{display:block;white-space:nowrap}
+
 /* ---------- catering & celebration cakes ---------- */
 .offers{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,32px)}
 .offer{position:relative;background:var(--bg-2);border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;padding:14px;gap:4px}
